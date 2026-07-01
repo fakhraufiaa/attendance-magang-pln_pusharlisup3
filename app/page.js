@@ -85,9 +85,9 @@ export default function Home() {
               <div className="absolute bottom-0 left-0 w-24 h-24 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
               
               <div className="relative z-10 text-white text-left">
-                <div className="text-5xl mb-3">☀️</div>
-                <h2 className="text-2xl font-bold">Daftar Hadir Pagi</h2>
-                <p className="text-white/80 text-sm mt-1">07.30</p>
+                <div className="text-5xl mb-3">🌤️</div>
+                <h2 className="text-2xl font-bold">Kedatangan</h2>
+                <p className="text-white/80 text-sm mt-1">Paling lambat 07.30</p>
                 <div className="mt-4 flex items-center gap-2 text-sm text-white/70 group-hover:text-white/90 transition">
                   <span>Klik untuk isi form</span>
                   <span className="text-xl group-hover:translate-x-1 transition-transform">→</span>
@@ -104,9 +104,9 @@ export default function Home() {
               <div className="absolute bottom-0 left-0 w-24 h-24 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
               
               <div className="relative z-10 text-white text-left">
-                <div className="text-5xl mb-3">🌙</div>
-                <h2 className="text-2xl font-bold">Daftar Hadir Sore</h2>
-                <p className="text-white/80 text-sm mt-1">16.00</p>
+                <div className="text-5xl mb-3">🌇</div>
+                <h2 className="text-2xl font-bold">Kepulangan</h2>
+                <p className="text-white/80 text-sm mt-1">Mulai dari 16.00</p>
                 <div className="mt-4 flex items-center gap-2 text-sm text-white/70 group-hover:text-white/90 transition">
                   <span>Klik untuk isi form</span>
                   <span className="text-xl group-hover:translate-x-1 transition-transform">→</span>

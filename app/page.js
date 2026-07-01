@@ -13,7 +13,7 @@ export default function Home() {
   //   }
   // };
   const handleClick = (link, shift) => {
-    const icon = shift === 'Pagi' ? '☀️' : '🌙';
+    const icon = shift === 'Kedatangan' ? '☀️' : '🌙';
     
     Swal.fire({
       title: `Daftar Hadir ${shift}`,
@@ -63,6 +63,7 @@ export default function Home() {
                 />
               </div>
             </div>
+            <br />
             <h1 className="text-2xl md:text-3xl font-bold text-[#0b2b4b]">
               Daftar Kehadiran Magang 
             </h1>
@@ -78,7 +79,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Tombol Pagi */}
             <button
-              onClick={() => handleClick(linkPagi, 'Pagi')}
+              onClick={() => handleClick(linkPagi, 'Kedatangan')}
               className="group relative overflow-hidden bg-gradient-to-br from-[#0b2b4b] to-[#1a3f5e] hover:from-[#1a3f5e] hover:to-[#0b2b4b] rounded-2xl p-8 transition-all duration-300 transform hover:scale-[1.02] hover:shadow-xl"
             >
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
@@ -97,7 +98,7 @@ export default function Home() {
 
             {/* Tombol Sore */}
             <button
-              onClick={() => handleClick(linkSore, 'Sore')}
+              onClick={() => handleClick(linkSore, 'Kepulangan')}
               className="group relative overflow-hidden bg-gradient-to-br from-[#1d3e5e] to-[#2c4b6e] hover:from-[#2c4b6e] hover:to-[#1d3e5e] rounded-2xl p-8 transition-all duration-300 transform hover:scale-[1.02] hover:shadow-xl"
             >
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
